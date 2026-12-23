@@ -86,11 +86,15 @@ I'm a Computer Science & Engineering student who enjoys exploring the intersecti
 
 ## Quest Log
 
+<p align="center">
+  <img src="./assets/quest-log-title.svg" width="100%" alt="Quest Log" />
+</p>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-[![SkinRoute repository preview](https://opengraph.githubassets.com/1/aa-jim/SkinRoute)](https://github.com/aa-jim/SkinRoute)
+[![SkinRoute repository preview](./assets/repos/skinroute.svg)](https://github.com/aa-jim/SkinRoute)
 
 ### [SkinRoute](https://github.com/aa-jim/SkinRoute)
 
@@ -108,7 +112,7 @@ A planning tool for Mobile Legends: Bang Bang event skins.
 </td>
 <td width="50%" valign="top">
 
-[![Art-Gallery repository preview](https://opengraph.githubassets.com/1/aa-jim/Art-Gallery)](https://github.com/aa-jim/Art-Gallery)
+[![Art-Gallery repository preview](./assets/repos/art-gallery.svg)](https://github.com/aa-jim/Art-Gallery)
 
 ### [Art-Gallery](https://github.com/aa-jim/Art-Gallery)
 
@@ -127,7 +131,7 @@ A personal space to showcase digital artwork and creative experiments.
 <tr>
 <td width="50%" valign="top">
 
-[![Decoding Season repository preview](https://opengraph.githubassets.com/1/teamakrasia/Decodify_Starter)](https://github.com/teamakrasia/Decodify_Starter)
+[![Decoding Season repository preview](./assets/repos/decoding-season.svg)](https://github.com/teamakrasia/Decodify_Starter)
 
 ### [Decoding Season](https://github.com/teamakrasia/Decodify_Starter)
 
@@ -140,7 +144,7 @@ Team project, heavy contributor. A six-level platformer with a boss fight.
 </td>
 <td width="50%" valign="top">
 
-[![Mars Horizon repository preview](https://opengraph.githubassets.com/1/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer)](https://github.com/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer)
+[![Mars Horizon repository preview](./assets/repos/mars-horizon.svg)](https://github.com/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer)
 
 ### [Mars Horizon](https://github.com/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer)
 
@@ -155,7 +159,7 @@ A collaborative NASA Space Apps Challenge project focused on teaching space expl
 <tr>
 <td width="50%" valign="top">
 
-[![Chain-Reaction repository preview](https://opengraph.githubassets.com/1/aa-jim/Chain-Reaction)](https://github.com/aa-jim/Chain-Reaction)
+[![Chain-Reaction repository preview](./assets/repos/chain-reaction.svg)](https://github.com/aa-jim/Chain-Reaction)
 
 ### [Chain-Reaction](https://github.com/aa-jim/Chain-Reaction)
 
@@ -168,7 +172,7 @@ A fold-and-pass browser party game.
 </td>
 <td width="50%" valign="top">
 
-[![LoL-Clipper repository preview](https://opengraph.githubassets.com/1/aa-jim/LoL-Clipper)](https://github.com/aa-jim/LoL-Clipper)
+[![LoL-Clipper repository preview](./assets/repos/lol-clipper.svg)](https://github.com/aa-jim/LoL-Clipper)
 
 ### [LoL-Clipper](https://github.com/aa-jim/LoL-Clipper)
 
@@ -183,7 +187,7 @@ A Python project from my workshop.
 <tr>
 <td width="50%" valign="top">
 
-[![Duck Dash repository preview](https://opengraph.githubassets.com/1/Shabab47/Duck_Dash)](https://github.com/Shabab47/Duck_Dash)
+[![Duck Dash repository preview](./assets/repos/duck-dash.svg)](https://github.com/Shabab47/Duck_Dash)
 
 ### [Duck Dash](https://github.com/Shabab47/Duck_Dash)
 
@@ -196,7 +200,7 @@ Team project, heavy contributor. A side-scrolling runner where you manage health
 </td>
 <td width="50%" valign="top">
 
-[![Pokedex-pokeAPI repository preview](https://opengraph.githubassets.com/1/aa-jim/Pokedex-pokeAPI)](https://github.com/aa-jim/Pokedex-pokeAPI)
+[![Pokedex-pokeAPI repository preview](./assets/repos/pokedex-pokeapi.svg)](https://github.com/aa-jim/Pokedex-pokeAPI)
 
 ### [Pokedex-pokeAPI](https://github.com/aa-jim/Pokedex-pokeAPI)
 
@@ -231,14 +235,28 @@ A Pokémon-themed project exploring API integration and web development.
 
 ## Beyond the Code
 
+<table>
+<tr>
+<td width="55%" valign="top">
+
 When I'm not coding, you'll probably find me:
 
+**Art & Design**
 - Drawing anime characters and experimenting with digital art.
 - Exploring UI designs and creative interfaces.
+
+**Play & Ideas**
 - Playing strategy games and RPGs.
 - Exploring game mechanics and new ideas.
 
----
+</td>
+<td width="45%" valign="top">
+
+<img src="./assets/beyond-code.svg" width="100%" alt="Pixel art of a creative desk with a drawing canvas, UI wireframe, controller and lightbulb" />
+
+</td>
+</tr>
+</table>
 
 <p align="center">
   <i>"Creating things is my favourite way of learning."</i>
