@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=FF4D6D&center=true&vCenter=true&width=600&lines=CSE+Student;Creative+Developer;UI%2FUX+%26+Digital+Art+Enthusiast;Game+Development+Explorer" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=FF4D6D&center=true&vCenter=true&width=600&lines=CSE+Student;Creative+Developer;UI%2FUX+%26+Digital+Art+Enthusiast;Game+Development;Game+Design;Character+Design" alt="Typing introduction" />
   </a>
 </p>
 
@@ -27,8 +27,8 @@
 
 ```yaml
 player: Jim
-class: CSE Student / Creative Developer
-skills: [Frontend, UI/UX, Digital art, Game dev]
+class: Creative Developer
+skills: [Frontend, UI/UX, Art, Game dev]
 current_quest: Turning ideas into playable things
 ```
 
@@ -36,13 +36,11 @@ current_quest: Turning ideas into playable things
 
 I'm a Computer Science & Engineering student who enjoys exploring the intersection of technology and creativity.
 
-- Currently pursuing **Computer Science & Engineering**.
-- Interested in **Frontend Development and UI/UX Engineering**.
+- Currently pursuing **Computer Science & Engineering (B.Sc)**.
+- Interested in **Frontend Development, Game Development, Game Design and UI/UX Engineering**.
 - Exploring **Digital Art, Graphics Design and Character Design**.
 - Fascinated by **Game Development and Interactive Experiences**.
 - I enjoy turning ideas into functional and visually engaging projects.
-
-I believe good software isn't just about how it works, but also about how people experience it.
 
 ---
 
