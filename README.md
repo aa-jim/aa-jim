@@ -90,6 +90,8 @@ I'm a Computer Science & Engineering student who enjoys exploring the intersecti
 <tr>
 <td width="50%" valign="top">
 
+[![SkinRoute repository preview](https://opengraph.githubassets.com/1/aa-jim/SkinRoute)](https://github.com/aa-jim/SkinRoute)
+
 ### [SkinRoute](https://github.com/aa-jim/SkinRoute)
 
 A planning tool for Mobile Legends: Bang Bang event skins.
@@ -106,6 +108,8 @@ A planning tool for Mobile Legends: Bang Bang event skins.
 </td>
 <td width="50%" valign="top">
 
+[![Art-Gallery repository preview](https://opengraph.githubassets.com/1/aa-jim/Art-Gallery)](https://github.com/aa-jim/Art-Gallery)
+
 ### [Art-Gallery](https://github.com/aa-jim/Art-Gallery)
 
 A personal space to showcase digital artwork and creative experiments.
@@ -116,36 +120,42 @@ A personal space to showcase digital artwork and creative experiments.
 
 **Tech:** React · JavaScript · CSS
 
-[View Repository](https://github.com/aa-jim/Art-Gallery)
+[Live Demo](https://aa-jim.github.io/Art-Gallery/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Pokedex-pokeAPI](https://github.com/aa-jim/Pokedex-pokeAPI)
+[![Decoding Season repository preview](https://opengraph.githubassets.com/1/teamakrasia/Decodify_Starter)](https://github.com/teamakrasia/Decodify_Starter)
 
-A Pokémon-themed project exploring API integration and web development.
+### [Decoding Season](https://github.com/teamakrasia/Decodify_Starter)
 
-**Tech:** JavaScript · PokeAPI
+Team project, heavy contributor. A six-level platformer with a boss fight.
 
-[View Repository](https://github.com/aa-jim/Pokedex-pokeAPI)
+**Tech:** Phaser 3 · TypeScript
+
+[Live Demo](https://decodify-starter-kappa.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### [Junior Astronaut Mission Trainer](https://github.com/Theteamakrasia/akrasia)
+[![Mars Horizon repository preview](https://opengraph.githubassets.com/1/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer)](https://github.com/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer)
+
+### [Mars Horizon](https://github.com/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer)
 
 A collaborative NASA Space Apps Challenge project focused on teaching space exploration through an interactive game.
 
 **Focus:** UI/UX · Frontend · Game Design
 
-[View Project](https://github.com/Theteamakrasia/akrasia)
+[Live Demo](https://mars-horizon-azure.vercel.app/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+
+[![Chain-Reaction repository preview](https://opengraph.githubassets.com/1/aa-jim/Chain-Reaction)](https://github.com/aa-jim/Chain-Reaction)
 
 ### [Chain-Reaction](https://github.com/aa-jim/Chain-Reaction)
 
@@ -153,8 +163,12 @@ A fold-and-pass browser party game.
 
 **Tech:** TypeScript
 
+[Live Demo](https://chain-reaction-84i.pages.dev/)
+
 </td>
 <td width="50%" valign="top">
+
+[![LoL-Clipper repository preview](https://opengraph.githubassets.com/1/aa-jim/LoL-Clipper)](https://github.com/aa-jim/LoL-Clipper)
 
 ### [LoL-Clipper](https://github.com/aa-jim/LoL-Clipper)
 
@@ -162,10 +176,14 @@ A Python project from my workshop.
 
 **Tech:** Python · OpenCV
 
+[View Repository](https://github.com/aa-jim/LoL-Clipper)
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+
+[![Duck Dash repository preview](https://opengraph.githubassets.com/1/Shabab47/Duck_Dash)](https://github.com/Shabab47/Duck_Dash)
 
 ### [Duck Dash](https://github.com/Shabab47/Duck_Dash)
 
@@ -173,14 +191,20 @@ Team project, heavy contributor. A side-scrolling runner where you manage health
 
 **Tech:** Java · JavaFX
 
+[View Repository](https://github.com/Shabab47/Duck_Dash)
+
 </td>
 <td width="50%" valign="top">
 
-### [Decodify](https://github.com/teamakrasia/Decodify_Starter)
+[![Pokedex-pokeAPI repository preview](https://opengraph.githubassets.com/1/aa-jim/Pokedex-pokeAPI)](https://github.com/aa-jim/Pokedex-pokeAPI)
 
-Team project, heavy contributor. A six-level platformer with a boss fight.
+### [Pokedex-pokeAPI](https://github.com/aa-jim/Pokedex-pokeAPI)
 
-**Tech:** Phaser 3 · TypeScript
+A Pokémon-themed project exploring API integration and web development.
+
+**Tech:** JavaScript · PokeAPI
+
+[Live Demo](https://aa-jim.github.io/Pokedex-pokeAPI/)
 
 </td>
 </tr>
@@ -191,11 +215,12 @@ Team project, heavy contributor. A six-level platformer with a boss fight.
 ## GitHub Statistics
 
 <p align="center">
-  <img src="./profile-summary-card-output/radical/0-profile-details.svg" width="100%" alt="Contribution overview" />
-  <img src="./profile-summary-card-output/radical/3-stats.svg" width="49%" alt="GitHub stats" />
-  <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="49%" alt="Languages by repo" />
-  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="49%" alt="Languages by commit" />
-  <img src="https://streak-stats.demolab.com?user=aa-jim&theme=dark&hide_border=true&background=0D1117&ring=FF4D6D&fire=FF4D6D&currStreakLabel=FF4D6D" width="49%" alt="Contribution streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aa-jim&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=FF4D6D&icon_color=FF4D6D&text_color=C9D1D9&ring_color=FF4D6D" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aa-jim&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4D6D&text_color=C9D1D9&exclude_repo=DeOldify,SD-Automatic1111" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img width="80%" src="https://streak-stats.demolab.com?user=aa-jim&theme=dark&hide_border=true&background=0D1117&ring=FF4D6D&fire=FF4D6D&currStreakLabel=FF4D6D" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
