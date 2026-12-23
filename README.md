@@ -21,7 +21,16 @@
   </a>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Character Sheet
+
+```yaml
+player: Jim
+class: CSE Student / Creative Developer
+skills: [Frontend, UI/UX, Digital art, Game dev]
+current_quest: Turning ideas into playable things
+```
 
 ## About Me
 
@@ -35,7 +44,7 @@ I'm a Computer Science & Engineering student who enjoys exploring the intersecti
 
 I believe good software isn't just about how it works, but also about how people experience it.
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Tech Stack & Tools
 
@@ -46,7 +55,7 @@ I believe good software isn't just about how it works, but also about how people
 ### Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,java,cpp,git,github&theme=dark" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,react,nextjs,tailwind,nodejs,vite,java,cpp,git,github&theme=dark" alt="Development tools" />
 </p>
 
 ### Design & Creativity
@@ -55,9 +64,9 @@ I believe good software isn't just about how it works, but also about how people
   <img src="https://skillicons.dev/icons?i=figma,ps,blender&theme=dark" alt="Design tools" />
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## Featured Projects
+## Quest Log
 
 <table>
 <tr>
@@ -117,22 +126,65 @@ A collaborative NASA Space Apps Challenge project focused on teaching space expl
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Chain-Reaction](https://github.com/aa-jim/Chain-Reaction)
+
+A fold-and-pass browser party game.
+
+**Tech:** TypeScript
+
+</td>
+<td width="50%" valign="top">
+
+### [LoL-Clipper](https://github.com/aa-jim/LoL-Clipper)
+
+A Python project from my workshop.
+
+**Tech:** Python · OpenCV
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Duck Dash](https://github.com/Shabab47/Duck_Dash)
+
+Team project, heavy contributor. A side-scrolling runner where you manage health and sleep.
+
+**Tech:** Java · JavaFX
+
+</td>
+<td width="50%" valign="top">
+
+### [Decodify](https://github.com/teamakrasia/Decodify_Starter)
+
+Team project, heavy contributor. A six-level platformer with a boss fight.
+
+**Tech:** Phaser 3 · TypeScript
+
+</td>
+</tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aa-jim&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=FF4D6D&icon_color=FF4D6D&text_color=C9D1D9" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aa-jim&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4D6D&text_color=C9D1D9" alt="Most Used Languages" />
+  <img src="./profile-summary-card-output/radical/0-profile-details.svg" width="100%" alt="Contribution overview" />
+  <img src="./profile-summary-card-output/radical/3-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="49%" alt="Languages by repo" />
+  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="49%" alt="Languages by commit" />
+  <img src="https://streak-stats.demolab.com?user=aa-jim&theme=radical&hide_border=true" width="49%" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=aa-jim&theme=dark&hide_border=true&background=0D1117&ring=FF4D6D&fire=FF4D6D&currStreakLabel=FF4D6D" alt="GitHub Contribution Streak" />
+  <img src="https://raw.githubusercontent.com/aa-jim/aa-jim/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Beyond the Code
 
@@ -143,7 +195,7 @@ When I'm not coding, you'll probably find me:
 - Playing strategy games and RPGs.
 - Exploring game mechanics and new ideas.
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
   <i>"Creating things is my favourite way of learning."</i>
