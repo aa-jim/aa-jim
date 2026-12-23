@@ -21,7 +21,7 @@
   </a>
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+---
 
 ## Character Sheet
 
@@ -44,7 +44,7 @@ I'm a Computer Science & Engineering student who enjoys exploring the intersecti
 
 I believe good software isn't just about how it works, but also about how people experience it.
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+---
 
 ## Tech Stack & Tools
 
@@ -54,17 +54,37 @@ I believe good software isn't just about how it works, but also about how people
 
 ### Development
 
+**Languages**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,react,nextjs,tailwind,nodejs,vite,java,cpp,git,github&theme=dark" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,cpp&theme=dark" alt="Languages" />
+</p>
+
+**Frameworks & Libraries**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark" alt="Frameworks and libraries" />
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vite,git,github&theme=dark" alt="Developer tools" />
+</p>
+
+**IDEs & Editors**
+
+<p>
+  <img src="./assets/ide-tools.svg" height="48" alt="VS Code, IntelliJ IDEA, Android Studio, Visual Studio and Code::Blocks" />
 </p>
 
 ### Design & Creativity
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,ps,blender&theme=dark" alt="Design tools" />
+  <img src="https://skillicons.dev/icons?i=figma,ps,blender&theme=dark" height="48" alt="Figma, Photoshop and Blender" /><img src="./assets/art-tools.svg" height="48" alt="Krita, Ibis Paint and Canva" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+---
 
 ## Quest Log
 
@@ -168,7 +188,7 @@ Team project, heavy contributor. A six-level platformer with a boss fight.
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+---
 
 ## GitHub Statistics
 
@@ -177,14 +197,14 @@ Team project, heavy contributor. A six-level platformer with a boss fight.
   <img src="./profile-summary-card-output/radical/3-stats.svg" width="49%" alt="GitHub stats" />
   <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" width="49%" alt="Languages by repo" />
   <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="49%" alt="Languages by commit" />
-  <img src="https://streak-stats.demolab.com?user=aa-jim&theme=radical&hide_border=true" width="49%" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=aa-jim&theme=dark&hide_border=true&background=0D1117&ring=FF4D6D&fire=FF4D6D&currStreakLabel=FF4D6D" width="49%" alt="Contribution streak" />
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/aa-jim/aa-jim/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+---
 
 ## Beyond the Code
 
@@ -195,7 +215,7 @@ When I'm not coding, you'll probably find me:
 - Playing strategy games and RPGs.
 - Exploring game mechanics and new ideas.
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+---
 
 <p align="center">
   <i>"Creating things is my favourite way of learning."</i>
