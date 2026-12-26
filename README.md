@@ -219,12 +219,12 @@ A Pokémon-themed project exploring API integration and web development.
 ## GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="./assets/stats/overview.svg" alt="GitHub statistics overview with total contributions and recent activity" />
-  <img width="49%" src="./assets/stats/languages.svg" alt="Most used languages by code volume across public repositories" />
+  <img height="165" src="./assets/stats/overview.svg" alt="GitHub Statistics" />
+  <img height="165" src="./assets/stats/languages.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img width="96%" src="./assets/stats/streak.svg" alt="Contribution streak with current and longest streak ranges" />
+  <img width="80%" src="./assets/stats/streak.svg" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
