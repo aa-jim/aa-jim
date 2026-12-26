@@ -133,13 +133,13 @@ A personal space to showcase digital artwork and creative experiments.
 
 [![Decoding Season repository preview](./assets/repos/decoding-season.svg)](https://github.com/teamakrasia/Decodify_Starter)
 
-### [Decoding Season](https://github.com/teamakrasia/Decodify_Starter)
+### [Decoding Season](https://github.com/teamakrasia/Decoding-Seasons)
 
 Team project, heavy contributor. A six-level platformer with a boss fight.
 
 **Tech:** Phaser 3 · TypeScript
 
-[Live Demo](https://decodify-starter-kappa.vercel.app/)
+[Live Demo](https://decoding-seasons.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -219,12 +219,12 @@ A Pokémon-themed project exploring API integration and web development.
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aa-jim&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=FF4D6D&icon_color=FF4D6D&text_color=C9D1D9&ring_color=FF4D6D" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aa-jim&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4D6D&text_color=C9D1D9&exclude_repo=DeOldify,SD-Automatic1111" alt="Most Used Languages" />
+  <img width="49%" src="./assets/stats/overview.svg" alt="GitHub statistics overview with total contributions and recent activity" />
+  <img width="49%" src="./assets/stats/languages.svg" alt="Most used languages by code volume across public repositories" />
 </p>
 
 <p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=aa-jim&theme=dark&hide_border=true&background=0D1117&ring=FF4D6D&fire=FF4D6D&currStreakLabel=FF4D6D" alt="GitHub Contribution Streak" />
+  <img width="96%" src="./assets/stats/streak.svg" alt="Contribution streak with current and longest streak ranges" />
 </p>
 
 <p align="center">
@@ -235,28 +235,38 @@ A Pokémon-themed project exploring API integration and web development.
 
 ## Beyond the Code
 
+<p align="center">
+  <em>When I'm not coding, you'll probably find me:</em>
+</p>
+
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
-When I'm not coding, you'll probably find me:
+### 🎨 Art &amp; Design
 
-**Art & Design**
-- Drawing anime characters and experimenting with digital art.
-- Exploring UI designs and creative interfaces.
+<sub>DRAWING · PIXELS · INTERFACES</sub>
 
-**Play & Ideas**
-- Playing strategy games and RPGs.
-- Exploring game mechanics and new ideas.
+- **Anime &amp; digital art** — drawing anime characters and experimenting with digital art.
+- **UI exploration** — designing creative interfaces that feel fun to use.
 
 </td>
-<td width="45%" valign="top">
+<td width="50%" valign="top">
 
-<img src="./assets/beyond-code.svg" width="100%" alt="Pixel art of a creative desk with a drawing canvas, UI wireframe, controller and lightbulb" />
+### 🎮 Play &amp; Ideas
+
+<sub>STRATEGY · RPGS · MECHANICS</sub>
+
+- **Strategy &amp; RPGs** — playing strategy games and RPGs, always up for one more turn.
+- **Game mechanics** — exploring how mechanics work and turning new ideas into play.
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <sub>✦ &nbsp; ✦ &nbsp; ✦</sub>
+</p>
 
 <p align="center">
   <i>"Creating things is my favourite way of learning."</i>
