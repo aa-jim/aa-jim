@@ -247,8 +247,8 @@ A Pokémon-themed project exploring API integration and web development.
 
 <sub>DRAWING · PIXELS · INTERFACES</sub>
 
-- **Anime &amp; digital art** — drawing anime characters and experimenting with digital art.
-- **UI exploration** — designing creative interfaces that feel fun to use.
+- **Anime &amp; digital art:** drawing anime characters and experimenting with digital art.
+- **UI exploration:** designing creative interfaces that feel fun to use.
 
 </td>
 <td width="50%" valign="top">
@@ -257,8 +257,8 @@ A Pokémon-themed project exploring API integration and web development.
 
 <sub>STRATEGY · RPGS · MECHANICS</sub>
 
-- **Strategy &amp; RPGs** — playing strategy games and RPGs, always up for one more turn.
-- **Game mechanics** — exploring how mechanics work and turning new ideas into play.
+- **Strategy &amp; RPGs:** playing strategy games and RPGs, always up for one more turn.
+- **Game mechanics:** exploring how mechanics work and turning new ideas into play.
 
 </td>
 </tr>
