@@ -14,10 +14,11 @@
 
 <p align="center">
   <a href="https://github.com/aa-jim">
-    <img src="https://img.shields.io/badge/GitHub-aa--jim-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="./assets/badge-github.svg" height="28" alt="GitHub" />
   </a>
+  &nbsp;
   <a href="https://github.com/aa-jim?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-FF4D6D?style=for-the-badge&logo=github" alt="Repositories" />
+    <img src="./assets/badge-repos.svg" height="28" alt="Repositories" />
   </a>
 </p>
 
