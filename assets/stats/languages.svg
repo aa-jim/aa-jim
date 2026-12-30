@@ -14,20 +14,20 @@
       <mask id="rect-mask">
         <rect x="0" y="0" width="250" height="8" fill="white" rx="5"/>
       </mask>
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="121.71" height="8" fill="#F1E05A"/>
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="121.71" y="0" width="55.24" height="8" fill="#3572A5"/>
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="176.95" y="0" width="41.01" height="8" fill="#3178C6"/>
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="217.96" y="0" width="22.73" height="8" fill="#663399"/>
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="240.69" y="0" width="18.41" height="8" fill="#E34C26"/>
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="121.45" height="8" fill="#F1E05A"/>
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="121.45" y="0" width="55.66" height="8" fill="#3572A5"/>
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="177.11" y="0" width="40.92" height="8" fill="#3178C6"/>
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="218.03" y="0" width="22.68" height="8" fill="#663399"/>
+        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="240.71" y="0" width="18.39" height="8" fill="#E34C26"/>
         <rect mask="url(#rect-mask)" data-testid="lang-progress" x="249.1" y="0" width="10.9" height="8" fill="#4D8BC9"/>
       <g transform="translate(0, 25)">
         <g transform="translate(0, 0)">
-          <g transform="translate(0, 0)"><circle cx="5" cy="6" r="5" fill="#F1E05A"/><text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 48.68%</text></g>
-          <g transform="translate(0, 25)"><circle cx="5" cy="6" r="5" fill="#3572A5"/><text data-testid="lang-name" x="15" y="10" class="lang-name">Python 22.09%</text></g>
-          <g transform="translate(0, 50)"><circle cx="5" cy="6" r="5" fill="#3178C6"/><text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 16.40%</text></g>
+          <g transform="translate(0, 0)"><circle cx="5" cy="6" r="5" fill="#F1E05A"/><text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 48.58%</text></g>
+          <g transform="translate(0, 25)"><circle cx="5" cy="6" r="5" fill="#3572A5"/><text data-testid="lang-name" x="15" y="10" class="lang-name">Python 22.26%</text></g>
+          <g transform="translate(0, 50)"><circle cx="5" cy="6" r="5" fill="#3178C6"/><text data-testid="lang-name" x="15" y="10" class="lang-name">TypeScript 16.37%</text></g>
         </g>
         <g transform="translate(150, 0)">
-          <g transform="translate(0, 0)"><circle cx="5" cy="6" r="5" fill="#663399"/><text data-testid="lang-name" x="15" y="10" class="lang-name">CSS 9.09%</text></g>
+          <g transform="translate(0, 0)"><circle cx="5" cy="6" r="5" fill="#663399"/><text data-testid="lang-name" x="15" y="10" class="lang-name">CSS 9.07%</text></g>
           <g transform="translate(0, 25)"><circle cx="5" cy="6" r="5" fill="#E34C26"/><text data-testid="lang-name" x="15" y="10" class="lang-name">HTML 3.36%</text></g>
           <g transform="translate(0, 50)"><circle cx="5" cy="6" r="5" fill="#4D8BC9"/><text data-testid="lang-name" x="15" y="10" class="lang-name">PowerShell 0.36%</text></g>
         </g>
